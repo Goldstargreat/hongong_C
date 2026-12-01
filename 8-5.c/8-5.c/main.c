@@ -1,14 +1,14 @@
-#define _CRT_SECURE_NO_WARNINGS 
+ï»¿#define _CRT_SECURE_NO_WARNINGS 
 #include <stdio.h>
-#include <string.h> // ¹®ÀÚ¿­ °ü·Ã ÇÔ¼ö ¿øÇüÀ» ¸ğ¾Æ ³õÀº Çì´õÆÄÀÏ
+#include <string.h> // ë¬¸ìì—´ ê´€ë ¨ í•¨ìˆ˜ ì›í˜•ì„ ëª¨ì•„ ë†“ì€ í—¤ë”íŒŒì¼
 
 int main(void)
 {
 	char str1[80] = "cat";
-	char str2[80]; // ÀÌ ½ÃÁ¡¿¡¼­´Â ÃÊ±âÈ­µÇÁö ¾Ê¾Æ ¾È¿¡ ¾î¶² °ªÀÌ µé¾îÀÖ´ÂÁö ¾Ë ¼ö ¾ø´Ù(¾²·¹±â°ª).
+	char str2[80]; // ì´ ì‹œì ì—ì„œëŠ” ì´ˆê¸°í™”ë˜ì§€ ì•Šì•„ ì•ˆì— ì–´ë–¤ ê°’ì´ ë“¤ì–´ìˆëŠ”ì§€ ì•Œ ìˆ˜ ì—†ë‹¤(ì“°ë ˆê¸°ê°’).
 
-	strcpy(str1, "tiger"); // str1 ¹è¿­¿¡ "tiger" º¹»ç
-	strcpy(str2, str1); // str2 ¹è¿­¿¡ str1 ¹è¿­ÀÇ ¹®ÀÚ¿­ º¹»ç
+	strcpy(str1, "tiger"); // str1 ë°°ì—´ì— "tiger" ë³µì‚¬
+	strcpy(str2, str1); // str2 ë°°ì—´ì— str1 ë°°ì—´ì˜ ë¬¸ìì—´ ë³µì‚¬
 	printf("%s, %s\n", str1,str2);
 
 	return 0;

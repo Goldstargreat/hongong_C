@@ -1,14 +1,14 @@
-#define _CRT_SECURE_NO_WARNINGS
+ï»¿#define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 
 int main(void)
 {
-	char str[80] = "applejam";           // ¹®ÀÚ¿­ ÃÊ±âÈ­
+	char str[80] = "applejam";           // ë¬¸ìì—´ ì´ˆê¸°í™”
 
-	printf("ÃÖÃÊ ¹®ÀÚ¿­: %s\n", str);    // ÃÊ±âÈ­ ¹®ÀÚ¿­ Ãâ·Â
-	printf("¹®ÀÚ¿­ ÀÔ·Â: ");
-    scanf("%s", str);                    // »õ·Î¿î ¹®ÀÚ¿­ ÀÔ·Â
-	printf("ÀÔ·Â ÈÄ ¹®ÀÚ¿­: %s\n", str); // ÀÔ·ÂµÈ ¹®ÀÚ¿­ Ãâ·Â 
+	printf("ìµœì´ˆ ë¬¸ìì—´: %s\n", str);    // ì´ˆê¸°í™” ë¬¸ìì—´ ì¶œë ¥
+	printf("ë¬¸ìì—´ ì…ë ¥: ");
+    scanf("%s", str);                    // ìƒˆë¡œìš´ ë¬¸ìì—´ ì…ë ¥
+	printf("ì…ë ¥ í›„ ë¬¸ìì—´: %s\n", str); // ì…ë ¥ëœ ë¬¸ìì—´ ì¶œë ¥ 
 
 	return 0;
 }

@@ -1,21 +1,21 @@
-#include <stdio.h>
+ï»¿#include <stdio.h>
 
-struct student // ±¸Á¶Ã¼ ¼±¾ğ 
+struct student // êµ¬ì¡°ì²´ ì„ ì–¸ 
 {
-	int num; // intÇü ¸â¹ö 
-	double grade; // doubleÇü ¸â¹ö
+	int num; // intí˜• ë©¤ë²„ 
+	double grade; // doubleí˜• ë©¤ë²„
 };
 
 int main(void)
 {
-	struct student s1; // struct studentÇüÀÇ º¯¼ö ¼±¾ğ 
+	struct student s1; // struct studentí˜•ì˜ ë³€ìˆ˜ ì„ ì–¸ 
 	
 	s1.num = 2;
 	s1.grade = 2.7;
-	printf("ÇĞ¹ø: %d\n", s1.num);
-	printf("ÇĞÁ¡: %.1lf\n", s1.grade);
+	printf("í•™ë²ˆ: %d\n", s1.num);
+	printf("í•™ì : %.1lf\n", s1.grade);
 
 	return 0;
 }
 
-// ±¸Á¶Ã¼¸¦ ¼±¾ğÇÏ°í ¸â¹ö¸¦ »ç¿ëÇÏ´Â ¹æ¹ı 
+// êµ¬ì¡°ì²´ë¥¼ ì„ ì–¸í•˜ê³  ë©¤ë²„ë¥¼ ì‚¬ìš©í•˜ëŠ” ë°©ë²• 

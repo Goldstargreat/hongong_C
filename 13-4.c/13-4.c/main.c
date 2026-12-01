@@ -1,4 +1,4 @@
-#include <stdio.h>
+ï»¿#include <stdio.h>
 
 void auto_func(void);
 void static_func(void);
@@ -7,12 +7,12 @@ int main(void)
 {
 	int i;
 
-	printf("ÀÏ¹İ Áö¿ª º¯¼ö¸¦ »ç¿ëÇÑ ÇÔ¼ö...\n");
+	printf("ì¼ë°˜ ì§€ì—­ ë³€ìˆ˜ë¥¼ ì‚¬ìš©í•œ í•¨ìˆ˜...\n");
 	for (i = 0; i < 3; i++)
 	{
 		auto_func();
 	}
-	printf("Á¤Àû Áö¿ª º¯¼ö¸¦ »ç¿ëÇÑ ÇÔ¼ö...\n");
+	printf("ì •ì  ì§€ì—­ ë³€ìˆ˜ë¥¼ ì‚¬ìš©í•œ í•¨ìˆ˜...\n");
 	for (i = 0; i < 3; i++)
 	{
 		static_func();

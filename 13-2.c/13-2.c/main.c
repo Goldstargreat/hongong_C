@@ -1,18 +1,18 @@
-#include <stdio.h>
+ï»¿#include <stdio.h>
 
 int main(void)
 {
 	int a = 10, b = 20;
 
-	printf("±³È¯ Àü a¿Í bÀÇ °ª: %d, %d\n", a, b);
-	{			  // ºí·ÏÀÇ ½ÃÀÛ
-		int a = 0, b = 0, temp; // temp º¯¼ö ¼±¾ğ
+	printf("êµí™˜ ì „ aì™€ bì˜ ê°’: %d, %d\n", a, b);
+	{			  // ë¸”ë¡ì˜ ì‹œì‘
+		int a = 0, b = 0, temp; // temp ë³€ìˆ˜ ì„ ì–¸
 
 		temp = a;
 		a = b; 
 		b = temp;
 	}
-	printf("±³È¯ ÈÄ a¿Í bÀÇ °ª: %d, %d\n", a, b);
+	printf("êµí™˜ í›„ aì™€ bì˜ ê°’: %d, %d\n", a, b);
 
 	return 0;
 }

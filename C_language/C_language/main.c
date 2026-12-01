@@ -1,20 +1,20 @@
-//#include <stdio.h>
+ï»¿//#include <stdio.h>
 //
-//struct score  // ±¸Á¶Ã¼ ¼±¾ð
+//struct score  // êµ¬ì¡°ì²´ ì„ ì–¸
 //{
-//	int kor; // ±¹¾î Á¡¼ö¸¦ ÀúÀåÇÒ ¸â¹ö 
+//	int kor; // êµ­ì–´ ì ìˆ˜ë¥¼ ì €ìž¥í•  ë©¤ë²„ 
 //	int eng;
 //	int math;
 //};
 //
 //int main(void)
 //{
-//	struct score yuni = {90, 80, 70}; // ±¸Á¶Ã¼ º¯¼ö ¼±¾ð°ú ÃÊ±âÈ­
-//	struct score *ps = &yuni; // ±¸Á¶Ã¼ Æ÷ÀÎÅÍ¿¡ ÁÖ¼Ò ÀúÀå
+//	struct score yuni = {90, 80, 70}; // êµ¬ì¡°ì²´ ë³€ìˆ˜ ì„ ì–¸ê³¼ ì´ˆê¸°í™”
+//	struct score *ps = &yuni; // êµ¬ì¡°ì²´ í¬ì¸í„°ì— ì£¼ì†Œ ì €ìž¥
 //
-//	printf("±¹¾î: %d\n", (*ps).kor); // ±¸Á¶Ã¼ Æ÷ÀÎÅÍ·Î ¸â¹ö Á¢±Ù
-//	printf("¿µ¾î: %d\n", ps->eng); // -> ¿¬»êÀÚ »ç¿ë 
-//	printf("¼öÇÐ: %d\n", ps->math);
+//	printf("êµ­ì–´: %d\n", (*ps).kor); // êµ¬ì¡°ì²´ í¬ì¸í„°ë¡œ ë©¤ë²„ ì ‘ê·¼
+//	printf("ì˜ì–´: %d\n", ps->eng); // -> ì—°ì‚°ìž ì‚¬ìš© 
+//	printf("ìˆ˜í•™: %d\n", ps->math);
 //
 //	return 0;
 //}
@@ -28,20 +28,20 @@ struct Student {
     int age;
 };
 
-// ¸Þ¸ð¸® ÇÒ´ç + ÃÊ±âÈ­¸¦ ÇÑ ¹ø¿¡
+// ë©”ëª¨ë¦¬ í• ë‹¹ + ì´ˆê¸°í™”ë¥¼ í•œ ë²ˆì—
 struct Student * Student_create(const char* name, int age) 
 {
     struct Student * s = (struct Student*)malloc(sizeof(struct Student));
     if (s == NULL) 
     {
-        return NULL;          // ¸Þ¸ð¸® ºÎÁ·
+        return NULL;          // ë©”ëª¨ë¦¬ ë¶€ì¡±
     }
     strcpy(s->name, name);
     s->age = age;
-    return s;                 // ¸¸µé¾îÁø ±¸Á¶Ã¼ÀÇ ÁÖ¼Ò ¹ÝÈ¯
+    return s;                 // ë§Œë“¤ì–´ì§„ êµ¬ì¡°ì²´ì˜ ì£¼ì†Œ ë°˜í™˜
 }
 
-// ¼Ò¸êÀÚ ¿ªÇÒ
+// ì†Œë©¸ìž ì—­í• 
 void Student_destroy(struct Student* s) 
 {
     free(s);
@@ -49,8 +49,8 @@ void Student_destroy(struct Student* s)
 
 int main(void) 
 {
-    struct Student* s = Student_create("¹Ú°æ±¸", 25);
+    struct Student* s = Student_create("ë°•ê²½êµ¬", 25);
     printf("%s %d\n", s->name, s->age);
-    Student_destroy(s);       // ´Ù ¾²¸é ¹Ýµå½Ã ÇØÁ¦
+    Student_destroy(s);       // ë‹¤ ì“°ë©´ ë°˜ë“œì‹œ í•´ì œ
     return 0;
 }
