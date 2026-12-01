@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="malloc.c/malloc.c.vcxproj" Id="2eeb6137-2c4a-4b0a-9370-49bdec759abe" />
+</Solution>

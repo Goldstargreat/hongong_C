@@ -1,0 +1,22 @@
+# 별도 GitHub 리포지토리로 관리하는 프로젝트
+ToDoList/
+LibraryManager/
+8-6.c/
+
+# Visual Studio
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.ipch
+*.pdb
+*.ilk
+*.obj
+*.exe
+*.tlog
+*.log
